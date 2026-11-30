@@ -1,0 +1,42 @@
+---
+aliases: ["Modular linear-optics collision model for quantum readout"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2611.37862"
+url: "http://arxiv.org/abs/2611.37862v1"
+published: "2026-11-27T18:20:53Z"
+ingested: "2026-11-30T18:19:04Z"
+authors:
+  - "Tanay Shardul Gangan"
+  - "Archak Purkayastha"
+---
+
+# Modular linear-optics collision model for quantum readout
+
+## Abstract
+
+> Homodyne and heterodyne measurements of propagating fields are commonly described by stochastic
+> master equations, whose derivation relies on stochastic calculus and must be adapted to each
+> detection chain. We develop a modular linear-optics collision model in which each element of the
+> chain is a gate unitary and each photodetector is a click operator. Composing these and tracing
+> out ancillas in known states gives effective Kraus operators. The model avoids stochastic
+> calculus, keeps individual photocounts, which matter for weak local oscillators and short
+> integration times, and reproduces the standard master equation and measurement operators in the
+> continuous-time limit. The Kraus operators of a simpler readout scheme serve as a module for a
+> more complex one, obtained by adding or replacing gates. We show this with two examples. First,
+> we derive a homodyne module and use it to build a heterodyne module. Applied to dispersive qubit
+> readout, it reveals a fundamental assignment error that depends on the initial qubit state and
+> persists at any finite integration time even in ideal readout, i.e., without qubit decoherence
+> or detection imperfections. Since the photocounts remain discrete, the quadrature statistics
+> also cross over from Skellam to Gaussian with increasing local-oscillator strength, as expected.
+> Second, we add phase-preserving gain by replacing only the collision gate. The new three-mode
+> gate combines beam-splitter coupling and two-mode squeezing, as in superconducting parametric
+> couplers. The gain adds only the minimum noise allowed by quantum mechanics but also acts back
+> on the readout mode. This back-action, which a description of the gain as added noise alone
+> misses, is needed for the correct signal-to-noise ratio. Our framework thus provides a
+> microscopic, practical, and modular route to modeling, and ultimately optimizing, complex
+> quantum readout chains.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
