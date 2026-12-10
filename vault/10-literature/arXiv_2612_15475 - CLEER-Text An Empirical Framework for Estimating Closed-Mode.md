@@ -1,0 +1,34 @@
+---
+aliases: ["CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.15475"
+url: "http://arxiv.org/abs/2612.15475v1"
+published: "2026-12-09T18:54:52Z"
+ingested: "2026-12-10T21:56:36Z"
+authors:
+  - "Nidhal Jegham"
+  - "Chan Young Koh"
+  - "Boris Gamazaychikov"
+  - "Sasha Luccioni"
+---
+
+# CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies
+
+## Abstract
+
+> As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and
+> track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation
+> Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a
+> mean and standard deviation, for both prefill and output tokens. It is based on the following
+> four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth
+> regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest
+> proxy architectures; 3) Projecting based on benchmarked power, throughput, and performance
+> characteristics; and 4) Distributing the weighted proxies to estimate the range of energy per
+> input and output unit. The goal of this approach is to more accurately estimate the energy
+> demands of the most widely used AI models, enabling users and developers to make more informed
+> decisions in their personal and professional AI use.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
