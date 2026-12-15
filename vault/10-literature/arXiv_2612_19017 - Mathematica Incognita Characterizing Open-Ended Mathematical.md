@@ -1,0 +1,40 @@
+---
+aliases: ["Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.19017"
+url: "http://arxiv.org/abs/2612.19017v1"
+published: "2026-12-11T18:56:07Z"
+ingested: "2026-12-15T00:29:24Z"
+authors:
+  - "Sabrina Reguyal"
+  - "Noah D. Goodman"
+---
+
+# Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
+
+## Abstract
+
+> Mathematics has long depended on problem-solving as a guidepost for structuring and measuring
+> progress---a methodology that is strongly reflected in the development of mathematical AIs.
+> However, open-ended exploration, as well as the related activities of theory building and asking
+> new research questions, remain under-studied capabilities of language models. In order to
+> evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks
+> within equational theories---sets of equational axioms that define an algebraic structure. This
+> area of math is particularly useful for model evaluation due to the ease of instantiating
+> diverse, self-contained theories that are rarely described in literature, as well as the
+> possibility of using automated reasoning tools to generate problems within these theories which
+> remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of
+> successful explorations: future utility and idea diversity. As a proxy for future utility, we
+> measure the improvement in problem-solving performance when models are provided with an
+> exploration document. We observe clear but uneven benefits from exploration across models and
+> theories, some of which reveal differences in model behavior during the open-ended exploration
+> task.To measure idea diversity, we implement an automated reasoning query tool which enables
+> unambiguous comparison of research ideas across different explorations. We observe a shared core
+> and long tail of useful ideas across models. As language models advance in solving research math
+> problems, studying their behavior during open-ended exploration will become increasingly
+> important for comprehensive understanding of their research capabilities.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
