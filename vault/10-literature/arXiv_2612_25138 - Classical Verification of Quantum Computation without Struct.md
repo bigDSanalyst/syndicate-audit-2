@@ -1,0 +1,41 @@
+---
+aliases: ["Classical Verification of Quantum Computation without Structure"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.25138"
+url: "http://arxiv.org/abs/2612.25138v1"
+published: "2026-12-15T18:58:09Z"
+ingested: "2026-12-16T16:40:39Z"
+authors:
+  - "Atul Mantri"
+---
+
+# Classical Verification of Quantum Computation without Structure
+
+## Abstract
+
+> We show that a public random oracle alone suffices for classical verification of quantum
+> computation. An untrusted quantum prover sends a single classical string that anyone can check.
+> To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup
+> rely on structured assumptions such as learning with errors, or primitives such as homomorphic
+> encryption and obfuscation. In the quantum random oracle model, we give publicly verifiable one-
+> message classical protocols for BQP and SampBQP, sound against computationally unbounded quantum
+> provers making up to 2^λqueries for security parameter λ. The verifier's check is deterministic.
+> For SampBQP, the verifier uses fresh public coins to output a sample within any inverse-
+> polynomial trace distance, averaged over oracle and coins, of an ideal sample independent of any
+> external quantum reference. For QMA, we give a publicly verifiable NIZK argument of quantum
+> knowledge with classical proofs, whose honest prover uses polynomially many witness copies.
+> Given one copy of an efficient prover's state and black-box access to its unitaries, inverses,
+> and controlled versions, an expected polynomial-time extractor outputs a witness, up to complex
+> conjugation, accepted by an amplified verifier with probability at least the prover's minus
+> negligible loss. A variant gives strict polynomial-time extraction on fixed statements. Our
+> prover runs a variant of the Yamakawa-Zhandry algorithm [FOCS 2022] on encoded copies of a
+> Feynman-Kitaev history state. The codeword's oracle bits are distributed, up to small error, as
+> outcomes of one fixed measurement estimating both X and Z, so no state commitment is needed. We
+> also prove that, in this model, no classical qubit commitment in the syntax of Gunn et al. [STOC
+> 2025] is binding against computationally unbounded committers making polynomially many quantum
+> queries.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
